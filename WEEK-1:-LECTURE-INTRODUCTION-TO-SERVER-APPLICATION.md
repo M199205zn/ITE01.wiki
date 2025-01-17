@@ -1,6 +1,4 @@
-Here’s a detailed lesson plan for the topic "Introduction to Server Application, XAMPP, Apache, WML, and XML." It includes objectives, key concepts, explanations, and suggested activities.
 
----
 
 ### **Lesson Plan: Introduction to Server Application, XAMPP, Apache, WML, and XML**
 
@@ -89,11 +87,9 @@ By the end of this lesson, students will be able to:
   - Configuration files (e.g., Android apps, web servers).
   - Storing structured information (e.g., catalogs, invoices).
 
----
 
-### **Suggested Activities**
-
-#### **1. Hands-on Activity: Setting Up XAMPP**
+#### **1. Hands-on Activity: Setting Up XAMPP** 
+(To be discuss and do during/in Laboratory classes)
 - **Steps**:
   1. Download XAMPP from its official website.
   2. Install it on the student’s computer.
@@ -122,13 +118,8 @@ By the end of this lesson, students will be able to:
 
 ---
 
-#### **4. Class Discussion: Real-World Use Cases**
-- Discuss how XAMPP, Apache, WML, and XML are used in real-world scenarios, including their relevance today.
-
----
-
 #### **Assessment**
-1. **Quiz Questions**:
+1. **Questions**:
    - What is the purpose of a server application?
    - Explain the role of Apache in web development.
    - List the components of XAMPP.
