@@ -8,6 +8,9 @@ The System Development Life Cycle (SDLC) is a structured methodology used for de
 6. **Deployment:** Release the system to the production environment, ensuring it’s fully operational for end-users.  
 7. **Maintenance:** Update the system as necessary, fix bugs, and ensure smooth operation over time.  
 
+![image](https://github.com/user-attachments/assets/c56ef445-4bce-4e10-9d66-ff9cc2165264)
+
+
 ### **The Agile Approach**  
 The Agile approach is a flexible and iterative methodology that emphasizes collaboration, customer feedback, and incremental progress. It is best suited for projects that require adaptability to changing requirements. Key characteristics include:  
 1. **Iterative Development:** Agile breaks down the project into small, manageable iterations or sprints, usually lasting 2–4 weeks.  
@@ -15,6 +18,9 @@ The Agile approach is a flexible and iterative methodology that emphasizes colla
 3. **Continuous Feedback:** Stakeholders review the deliverables at the end of each sprint and provide feedback for adjustments.  
 4. **Flexibility:** Responds quickly to changes in requirements, ensuring the project aligns with evolving business needs.  
 5. **Agile Frameworks:** Popular frameworks include Scrum, Kanban, and Extreme Programming (XP).  
+
+![image](https://github.com/user-attachments/assets/6fff5d74-c6bb-46eb-8851-b9af0ecb5818)
+
 
 ### **Object-Oriented Systems Analysis and Design (OOSAD)**  
 Object-Oriented Systems Analysis and Design (OOSAD) focuses on using objects (which encapsulate data and behavior) to model and design systems. Key concepts include:  
@@ -28,6 +34,9 @@ Object-Oriented Systems Analysis and Design (OOSAD) focuses on using objects (wh
    - **Analysis:** Model objects, their relationships, and behaviors.  
    - **Design:** Translate models into system architecture and design specifications.  
    - **Implementation:** Develop and test the object-oriented system.
+
+![image](https://github.com/user-attachments/assets/dd9d20d0-8dc7-4fa0-8613-08990366b96d)
+
 
 ### **Choosing Which Systems Development Method to Use**  
 The choice of a development methodology depends on several factors, such as project requirements, budget, time constraints, and team expertise. Key considerations include:  
