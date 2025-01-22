@@ -1,5 +1,5 @@
 <html><head></head><body><h3><strong>Activity: Create a Mini Project Using the SDLC Phases</strong></h3>
-<p><strong>Title:</strong> Building a Simple To-Do List Application Using SDLC</p>
+<p><strong>Title:</strong> Make a Simple To-Do List Application Using SDLC Diagram</p>
 <p><strong>Objective:</strong><br>
 Students will apply the System Development Life Cycle (SDLC) by creating a simple To-Do List application. This activity will help them understand and implement each phase of the SDLC in a hands-on manner.</p>
 <hr>
