@@ -44,10 +44,3 @@ Students will create a **hierarchical diagram** to visualize an organizational o
    - Label each element correctly.  
 
 ---
-
-### **Assessment:**  
-- Students submit their diagrams (hand-drawn or digital).  
-- Evaluate based on **clarity, correctness, completeness, and hierarchy structure.**  
-- Discuss real-world applications of hierarchical diagrams.  
-
----
